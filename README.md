@@ -71,7 +71,7 @@ Arguments (`key=value`, lists comma separated), all in `Config.java`:
 - `suspend`: methods that suspend a fiber (defaults to sleep/join/yield/wait).
 - `mode=warn`: report without failing, for a first look at an existing code base.
 
-A complete worked setup is [jr](https://github.com/jarrunner/jr): the `<nativecheck>` property in `jr/pom.xml`, and the section "Native memory" of `jr/README.md`.
+A complete worked setup is [jr](https://github.com/jarrunner/jr): the `<nativecheck>` property in its [`pom.xml`](https://github.com/jarrunner/jr/blob/main/pom.xml), and the rules for native memory written at the top of its [`N.java`](https://github.com/jarrunner/jr/blob/main/src/main/java/jarrunner/jr/N.java).
 
 ## Tests
 
